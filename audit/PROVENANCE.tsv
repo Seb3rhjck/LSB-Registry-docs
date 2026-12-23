@@ -1,0 +1,5 @@
+resultado	archivo	commit	ruta_en_repo	sha256	repositorio_origen
+IGUAL	LSB-RE-20260206-0001-AST-SPEC.chain.json	7d24d3e0d1303d8a5207813365f75ecfe6c5bf36	registry/audit/LSB-RE-20260206-0001-AST-SPEC.chain.json	000e3171215d3749b6cfebe088ad1093d4ad11a02651496a528c92e42ea5129f	Seb3rhjck/lsb-registry
+IGUAL	LSB-RE-20260217-0002-AST-SPEC.chain.json	6dd51728a5784435b966e72a59195df004c651f2	registry/audit/LSB-RE-20260217-0002-AST-SPEC.chain.json	427800e1b80cad89683126c4ae805b4006eaa9df23539e371f3cd1f4adaec648	Seb3rhjck/lsb-registry
+IGUAL	LSB-RE-20260206-0001-AST-SPEC.bindings.json	7d24d3e0d1303d8a5207813365f75ecfe6c5bf36	registry/bindings/LSB-RE-20260206-0001-AST-SPEC.bindings.json	774c2149a6a2a34d17c817e543108f1564d9f82170984d8b5161da166a4604fd	Seb3rhjck/lsb-registry
+IGUAL	LSB-RE-20260217-0002-AST-SPEC.bindings.json	6dd51728a5784435b966e72a59195df004c651f2	registry/bindings/LSB-RE-20260217-0002-AST-SPEC.bindings.json	3def41b4a171571a2df5ebd212ac9d0ed645d65825575f2c54e6d143d1af7938	Seb3rhjck/lsb-registry
