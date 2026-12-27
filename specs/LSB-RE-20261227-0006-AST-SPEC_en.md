@@ -1,8 +1,8 @@
 Registry-ID: LSB-RE-20261227-0006-AST-SPEC
-Version: REV6-DRAFT
+Version: REV6-FROZEN
 Date: 2026-12-27
 Author: Sebastian Ordoñez (Balthier)
-Status: DRAFT (enters audit/ORDER.txt when frozen)
+Status: FROZEN (2026-12-27). Changes require a new revision.
 Canonical-Lang: en
 Supplementary-Lang: es, zh (after freezing)
 Amends: REV1 §4 (runtime expansion of REC, bounded), REV1 §9 (reader memory). REV3, REV4, REV5 unchanged.
@@ -54,7 +54,7 @@ The reader uses a constant table of 360 integer entries (sin and cos, scaled), w
 - Zero dynamic allocations during drawing.
 - Stack depth never exceeds d and never exceeds 32.
 
-## 7. Rebasing (PROPOSED, requires approval)
+## 7. Rebasing (APPROVED 2026-12-27)
 
 When the accumulated scale falls below a threshold, the reader makes the current subtree a new root with depth d-k. Valid only when the REC body is identical at every level (self-similar). Not valid for templates that vary by level. This operation is a view change, not an expression evaluation.
 
