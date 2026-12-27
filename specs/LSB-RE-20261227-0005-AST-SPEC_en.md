@@ -2,7 +2,7 @@ Registry-ID: LSB-RE-20261227-0005-AST-SPEC
 Version: REV5-DRAFT
 Date: 2026-12-27
 Author: Sebastian Ordoñez (Balthier)
-Status: DRAFT (enters audit/ORDER.txt when frozen)
+Status: FROZEN (2026-12-27). Changes require a new revision.
 Canonical-Lang: en
 Supplementary-Lang: es, zh (translations follow the frozen English text)
 Amends: REV1 §4 and §9 (runtime animation excluded; node pool limit). REV3 and REV4 are unchanged.
