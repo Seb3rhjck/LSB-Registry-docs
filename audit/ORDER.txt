@@ -41,3 +41,6 @@ philosophy/NSA-1.0_es.md
 reports/EXP-0007-RESULT.md
 decisions/DEC-0001-NO-LOD.md
 reports/EXP-0008-PREDICTIONS.md
+reports/EXP-0007-CORRECTION.md
+reports/EXP-0008-RESULT.md
+reports/EXP-0009-PREDICTIONS.md
