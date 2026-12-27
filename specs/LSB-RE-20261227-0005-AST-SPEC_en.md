@@ -35,15 +35,30 @@ Inside the body, idx(<name>) returns the zero-based iteration index of that loop
 
 A module is a reusable block of statements. A use statement inserts a copy of the block at that point. Expansion happens in the parser, before unrolling. A module may use named indices of enclosing loops and may use other modules. Recursive use is a compile error. The binary contains no reference nodes.
 
-## 4. Node budget
+## 4. Memory budgets
 
-REV1 §9 set the node pool to 4096. REV5 sets the following limits, all fixed at build time:
+This revision amends REV1 §9. The two budgets below apply to different artifacts.
+
+4.1 Compiler (lyc2lsb). Runs on a development host. Measured on the build host (64-bit, clang 21.1.8):
+- sizeof(Node) = 24 bytes; sizeof(Token) = 24 bytes.
+- Internal node pool at 4096 nodes = 96 KiB (measured).
+- Internal node pool at 16384 nodes = 384 KiB (calculated; to be measured).
+- Token array at 16384 tokens = 384 KiB (calculated; to be measured).
+The compiler is not required to fit in 64 KiB. Its limits are the node and token counts in §4.3.
+
+4.2 Reader (runtime). Must fit in 64 KiB of data memory, excluding code. The reader does not load the node array. It validates and renders in a single streaming pass, keeping only:
+- the layer stack, at most 32 levels;
+- the offsets of the string table, at most 256 entries (512 bytes); names are not needed to render and are never copied;
+- the frame durations of the current animation, at most 256 entries (1 KiB).
+Its memory does not grow with the size of the file, so it supports any file within the format limit of 65535 nodes (REV3 §3).
+
+4.3 Node and token limits. Compiler only:
 - internal node pool: 16384 nodes;
 - tokens per source file: 16384;
 - total unrolled statements per compilation: 16384.
-The file limit of 65535 nodes (REV3 §3) is unchanged.
+The format limit of 65535 nodes per file is unchanged.
 
-For a three-way subdivision with two rules per leaf, the node count at depth d is approximately 5·3^d − 1, excluding the two root containers (4 nodes). Depth 6 fits 4096; depth 7 fits 16384; depth 8 fits 65535. These are estimates. The compiler's count is authoritative and is recorded in an experiment entry before any large pattern is committed.
+4.4 Depth estimates. For a three-way subdivision with two rules per leaf, the node count at depth d is approximately 5·3^d − 1, excluding the two root containers (4 nodes). Depth 6 fits 4096 nodes; depth 7 fits 16384; depth 8 fits 65535. The compiler's count is authoritative.
 
 ## 5. Frame animation (amends REV1 §4)
 
