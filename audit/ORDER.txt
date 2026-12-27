@@ -30,3 +30,5 @@ reports/EXP-0004-RESULT.md
 reports/EXP-0005-PREDICTIONS-2.md
 reports/EXP-0005-RESULT-C.md
 reports/EXP-0005-PREDICTIONS-B.md
+reports/EXP-0005-RESULT-C.md
+reports/EXP-0005-PREDICTIONS-B.md
