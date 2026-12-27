@@ -18,3 +18,4 @@ audit/LSB-RE-20260217-0002-AST-SPEC.chain.json
 audit/PROVENANCE.tsv
 README.md
 audit/ERRATA-0003.md
+audit/GOLDEN-0001.md
