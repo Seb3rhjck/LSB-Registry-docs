@@ -21,3 +21,4 @@ audit/ERRATA-0003.md
 audit/GOLDEN-0001.md
 reports/IMPL-STATUS-0002.md
 specs/LSB-RE-20261227-0004-AST-SPEC_en.md
+specs/LSB-RE-20261227-0005-AST-SPEC_en.md
