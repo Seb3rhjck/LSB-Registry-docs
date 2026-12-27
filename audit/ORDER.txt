@@ -26,3 +26,4 @@ reports/EXP-0003-PREDICTIONS.md
 reports/EXP-0003-RESULT.md
 reports/EXP-0004-PREDICTIONS.md
 reports/EXP-0005-PREDICTIONS.md
+reports/EXP-0004-RESULT.md
