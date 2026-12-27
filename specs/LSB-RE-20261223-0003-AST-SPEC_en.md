@@ -2,7 +2,7 @@ Registry-ID: LSB-RE-20261223-0003-AST-SPEC
 Version: REV3-DRAFT
 Date: 2026-12-23
 Author: Sebastian Ordoñez (Balthier)
-Status: DRAFT (enters audit/ORDER.txt when frozen)
+Status: FROZEN (2026-12-27). Changes require a new revision.
 Canonical-Lang: en
 Supplementary-Lang: es, zh (translations follow the frozen English text)
 Supersedes: none. REV1 and REV2 are not modified.
