@@ -51,3 +51,4 @@ reports/EXP-0010-PREDICTIONS.md
 reports/EXP-0010-RESULT.md
 reports/EXP-0011-PREDICTIONS.md
 reports/EXP-0011-RESULT.md
+reports/EXP-0012-PREDICTIONS.md
