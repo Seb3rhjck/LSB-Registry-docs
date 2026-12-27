@@ -36,3 +36,4 @@ reports/EXP-0005-RESULT-B.md
 reports/EXP-0006-RESULT.md
 reports/EXP-0006-RESULT.md
 reports/EXP-0007-PREDICTIONS.md
+specs/LSB-RE-20261227-0006-AST-SPEC_en.md
