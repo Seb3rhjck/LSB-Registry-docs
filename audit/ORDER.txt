@@ -38,3 +38,4 @@ reports/EXP-0006-RESULT.md
 reports/EXP-0007-PREDICTIONS.md
 specs/LSB-RE-20261227-0006-AST-SPEC_en.md
 philosophy/NSA-1.0_es.md
+reports/EXP-0007-RESULT.md
