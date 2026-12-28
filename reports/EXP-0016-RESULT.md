@@ -25,3 +25,10 @@ Status: CONFIRMED for Q1 (zoom 4), Q2, Q4, Q5 and exactness, with the caveats ab
 - Cause: the camera 8377100 0 was taken from e16_def. The "first" mode of reader.c uses the REV6 geometry without the scale rule, so it does not give a leaf of e16_half. The camera was not a leaf of its own pattern.
 - Effect: exactness is confirmed for e16_half only at zooms 1, 4 and 16 (lit > 0). Zoom 64 is re-measured with a camera taken from the new core.
 - Other results are unchanged.
+
+## Correction 2 (2026-12-28): valid matrix with camera at the first leaf
+
+Camera per file: e16_def 8377100,0; e16_half 11010045,0 (first_raw from core).
+Results: 8 of 8 rows NO_VACUO and EXACTO (cull 0 == cull 1).
+Caveat: e16_half at zoom 16 and 64 has lit 16384 and 65536 (full frame). The leaf side scales with zoom, so one leaf covers the viewport at high zoom. The exactness check is valid, but the image is not a fractal at those zooms; the evidence for shape is limited to zoom 1 and 4.
+Decision for the demo: pending (zoom limit, amendment for leaf subdivision, or documented behaviour).
