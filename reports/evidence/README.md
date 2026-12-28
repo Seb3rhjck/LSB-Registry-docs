@@ -1,7 +1,11 @@
 # Evidencia de DEMO-0001
 
 Capturas de la demo publicada en https://seb3rhjck.github.io/LSB/ (dispositivo móvil, diciembre 2026).
-Los archivos se conservan con su nombre original de la galería; su SHA-256 es la referencia de identidad.
-Se registran dos conjuntos con el mismo contenido:
-- 1000162698 a 1000162701 (sha256 35515ae6…, 495bd268…, f83b853c…, 95354f04…)
-- Screenshot_2026-12-28-00-39-13-56 a …00-40-06-93 (mismos sha256)
+Se conservan con su nombre original de la galería. Su SHA-256 es la referencia de identidad.
+
+| Archivo | SHA-256 |
+|---|---|
+| Screenshot_2026-12-28-00-39-13-56_40deb401b9ffe8e1df2f1cc5ba480b12.jpg | 35515ae65e6af820140d907402c79e304442235775785b2fada3d8e9be020637 |
+| Screenshot_2026-12-28-00-39-20-82_40deb401b9ffe8e1df2f1cc5ba480b12.jpg | 495bd26872422d5747e7d9aa434d5f1ecb3d596b121e0edbed2f06300cccc3d5 |
+| Screenshot_2026-12-28-00-39-51-41_40deb401b9ffe8e1df2f1cc5ba480b12.jpg | f83b853c711f2922f0cd036c9d2ed8aa413810d821a3bcc379675a08e1ad2ef2 |
+| Screenshot_2026-12-28-00-40-06-93_40deb401b9ffe8e1df2f1cc5ba480b12.jpg | 95354f04193363f2c52cbec87c3530b3852da53c6ff62a85df96bdd302b6ab4f |
