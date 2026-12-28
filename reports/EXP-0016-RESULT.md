@@ -18,3 +18,10 @@ Caveats:
 - Only one file and one camera. Shape variety requires squares at internal nodes (EXP-0017), not tested here.
 
 Status: CONFIRMED for Q1 (zoom 4), Q2, Q4, Q5 and exactness, with the caveats above.
+
+## Correction (2026-12-28)
+
+- The row e16_half zoom 64 (hash 5e509dc5) is VACUO: lit = 0. Not evidence of exactness.
+- Cause: the camera 8377100 0 was taken from e16_def. The "first" mode of reader.c uses the REV6 geometry without the scale rule, so it does not give a leaf of e16_half. The camera was not a leaf of its own pattern.
+- Effect: exactness is confirmed for e16_half only at zooms 1, 4 and 16 (lit > 0). Zoom 64 is re-measured with a camera taken from the new core.
+- Other results are unchanged.
