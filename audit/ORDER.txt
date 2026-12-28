@@ -66,3 +66,8 @@ reports/evidence/Screenshot_2026-12-28-00-39-13-56_40deb401b9ffe8e1df2f1cc5ba480
 reports/evidence/Screenshot_2026-12-28-00-39-20-82_40deb401b9ffe8e1df2f1cc5ba480b12.jpg
 reports/evidence/Screenshot_2026-12-28-00-39-51-41_40deb401b9ffe8e1df2f1cc5ba480b12.jpg
 reports/evidence/Screenshot_2026-12-28-00-40-06-93_40deb401b9ffe8e1df2f1cc5ba480b12.jpg
+reports/evidence/README.md
+reports/evidence/Screenshot_2026-12-28-00-39-13-56_40deb401b9ffe8e1df2f1cc5ba480b12.jpg
+reports/evidence/Screenshot_2026-12-28-00-39-20-82_40deb401b9ffe8e1df2f1cc5ba480b12.jpg
+reports/evidence/Screenshot_2026-12-28-00-39-51-41_40deb401b9ffe8e1df2f1cc5ba480b12.jpg
+reports/evidence/Screenshot_2026-12-28-00-40-06-93_40deb401b9ffe8e1df2f1cc5ba480b12.jpg
