@@ -9,4 +9,4 @@ Reason: at zoom 16 and above the image stops showing the shape of the pattern. S
 
 Not decided here: whether leaves should be subdivided or outlined at high zoom. That changes the rendering rule and needs a revision (REV8) with its own experiment.
 
-Status: DECIDED (demo only)
+Status: APPLIED in demo (2026-12-29, commit in LSB repository: "Demo: zoom máximo 4")
