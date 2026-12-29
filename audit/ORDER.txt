@@ -64,7 +64,6 @@ reports/evidence/Screenshot_2026-12-28-00-40-06-93_40deb401b9ffe8e1df2f1cc5ba480
 reports/evidence/README.md
 audit/NOTE-0001.md
 reports/EXP-0016-RESULT.md
-reports/EXP-0016-RESULT.md
 decisions/DEC-0002-DEMO-ZOOM.md
 reports/evidence/demo-0002/Screenshot_2026-12-28-15-24-24-23_40deb401b9ffe8e1df2f1cc5ba480b12.jpg
 reports/evidence/demo-0002/Screenshot_2026-12-28-15-24-39-71_40deb401b9ffe8e1df2f1cc5ba480b12.jpg
@@ -82,3 +81,4 @@ reports/evidence/demo-0002/Screenshot_2026-12-28-15-31-45-51_40deb401b9ffe8e1df2
 reports/evidence/demo-0002/Screenshot_2026-12-28-15-31-51-79_40deb401b9ffe8e1df2f1cc5ba480b12.jpg
 reports/evidence/demo-0002/Screenshot_2026-12-28-15-31-57-71_40deb401b9ffe8e1df2f1cc5ba480b12.jpg
 reports/DEMO-0002-GRAPHIC.md
+audit/NOTE-0002.md
